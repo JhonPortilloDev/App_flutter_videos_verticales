@@ -1,8 +1,19 @@
 # TokTik
 
-Aplicación móvil desarrollada con Flutter, pensada como punto de partida para explorar una experiencia de videos cortos en formato vertical.
+TokTik es una aplicación móvil desarrollada con Flutter para explorar una experiencia de videos cortos en formato vertical, inspirada en las plataformas de clips sociales. El proyecto también sirve como material de aprendizaje sobre reproducción de video y construcción de interfaces en Flutter.
 
-> **Estado:** el proyecto está en desarrollo. La pantalla conectada actualmente en `main.dart` es una vista inicial de prueba; las pantallas y componentes de descubrimiento todavía no están integrados como flujo completo.
+> **Estado del proyecto:** en desarrollo. La pantalla principal muestra una lista local de videos y permite reproducirlos; las acciones de interacción y la carga desde un backend todavía no están implementadas.
+
+## Funcionalidades actuales
+
+- Explorar videos deslizando verticalmente.
+- Reproducir videos locales automáticamente, en silencio y en bucle.
+- Pausar o reanudar la reproducción al tocar el video.
+- Mostrar el texto, las vistas y los likes de cada publicación.
+- Aplicar un degradado para mejorar la legibilidad del contenido sobre el video.
+- Mostrar un indicador mientras se carga la lista o se inicializa un video.
+
+Los botones de likes, vistas y reproducción son actualmente elementos visuales; sus acciones todavía no están conectadas.
 
 ## Requisitos
 
@@ -19,41 +30,44 @@ flutter pub get
 flutter run
 ```
 
+## Tecnologías principales
+
+- Flutter y Dart.
+- `video_player` para la reproducción de videos.
+- `provider` para el estado de la pantalla de descubrimiento.
+- `animate_do` para animaciones.
+- `material_ui` para los componentes de interfaz.
+
 ## Estructura del proyecto
 
 - `lib/config/`: tema y funciones auxiliares.
 - `lib/domain/`: entidades del dominio, como las publicaciones de video.
-- `lib/infrastructure/`: modelos de datos.
-- `lib/presentation/`: pantallas, proveedores de estado y widgets.
-- `lib/shared/data/`: datos locales de publicaciones de video.
+- `lib/infrastructure/`: modelos para convertir los datos de video.
+- `lib/presentation/`: pantalla de descubrimiento, proveedores y widgets.
+- `lib/shared/data/`: datos locales de las publicaciones.
+- `assets/videos/`: videos incluidos en la aplicación.
 
-## Tecnologías
+## Contenido de aprendizaje
 
-- Flutter y Dart.
-- `material_ui` para los componentes de interfaz.
+La aplicación explora conceptos útiles para crear un reproductor vertical de videos:
 
-## Temas puntuales de la sección
+- Manejo de assets y paquetes.
+- `GestureDetector`, posicionamiento y `Stack`.
+- Gradientes y reproducción con controladores de video.
+- Mappers, loops y aserciones.
+- Repositorios y datasources como próximos conceptos.
 
-En esta sección aprenderemos a crear un reproductor de videos vertical al estilo de TikTok. Puntualmente veremos:
+Esta sección se añadió al curso gracias a la retroalimentación de varias personas que participaron en la clase en vivo de DevTalles.
 
-- Manejo de assets.
-- Paquetes.
-- `GestureDetector`.
-- Posicionamiento de widgets.
-- Mappers.
-- Gradientes.
-- Loops.
-- Aserciones.
-- `Stack`.
-- Controladores de video.
-- Mucho más.
+### Recursos sobre `animate_do`
 
-Esta sección se añadió al curso gracias a la retroalimentación de varias personas que participaron en la clase en vivo de DevTalles, donde presenté esta aplicación y recomendaron incluirla.
-
-Además, el ejercicio va un paso más allá: servirá para aprender dos conceptos nuevos que veremos en la siguiente sección, los repositorios y los datasources.
+- [Playlist: ejemplo de uso](https://www.youtube.com/watch?v=48jIUnc1TQo&list=PLCKuOXG0bPi1E-uXVd4j2iLqkbTYaHARX&index=1), parte del curso intermedio de Flutter: Animaciones y diseños profesionales.
+- [Bases de Animate_do](https://www.youtube.com/watch?v=oreOdtQ124M)
+- [Uso intermedio de animate_do](https://www.youtube.com/watch?v=QLUI3Pxw1Z8)
+- [Nueva funcionalidad: animar entradas y salidas fácilmente](https://www.youtube.com/watch?v=w698MRVTB2E)
 
 ## Próximos pasos
 
-- Conectar la pantalla de descubrimiento como pantalla principal.
-- Completar la experiencia de reproducción y navegación de videos.
-- Añadir documentación visual cuando la interfaz esté lista.
+- Conectar las acciones de los botones de interacción.
+- Separar la carga de videos mediante repositorios y datasources.
+- Completar la navegación y la experiencia de reproducción.

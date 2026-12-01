@@ -15,7 +15,6 @@ class MyApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         ChangeNotifierProvider(
-          lazy: false,
           create: (_) => DiscoverProvider()..loadNextPage(),
         ),
       ],
