@@ -1,5 +1,7 @@
 
 import 'package:flutter_application_toktik/config/theme/app_theme.dart';
+import 'package:flutter_application_toktik/infrastructure/datasources/local_video_datasource_impl.dart';
+import 'package:flutter_application_toktik/infrastructure/repositories/video_post_repository_impl.dart';
 import 'package:flutter_application_toktik/presentation/providers/discover_provider.dart';
 import 'package:flutter_application_toktik/presentation/screens/discover/discover_screen.dart';
 import 'package:material_ui/material_ui.dart';
@@ -12,10 +14,17 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+    final videoPostRepository = VideoPostRepositoryImpl(
+      videoPostDatasource: LocalVideoDatasorceImp(),
+    );
+
     return MultiProvider(
       providers: [
         ChangeNotifierProvider(
-          create: (_) => DiscoverProvider()..loadNextPage(),
+          create: (_) =>
+              DiscoverProvider(videoPostRepository: videoPostRepository)
+                ..loadNextPage(),
         ),
       ],
       child: MaterialApp(

@@ -20,19 +20,22 @@ class VideoScrollableView extends StatelessWidget {
         final VideoPost videoPost = videos[index];
         return Stack(
           children:[
-            //Video
+            //Video --**--
             SizedBox.expand(
-              child: FullscreenPlayer(videoUrl: videoPost.videoUrl, caption: videoPost.caption),
+              child: FullscreenPlayer(
+                videoUrl: videoPost.videoUrl,
+                caption: videoPost.caption,
+              ),
             ),
             
-            
-            //Boton de video
+            //Boton de video --**--
             Positioned(
               bottom: 20,
               right: 20,
               child: VideoButtons(video: videoPost),
             ),
-            //Fondo del video
+
+            //Fondo del video --**--
             VideoBackground(),
           ]
         );

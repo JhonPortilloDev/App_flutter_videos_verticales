@@ -59,6 +59,16 @@ La aplicación explora conceptos útiles para crear un reproductor vertical de v
 
 Esta sección se añadió al curso gracias a la retroalimentación de varias personas que participaron en la clase en vivo de DevTalles.
 
+### Repositorios y datasources
+
+Esta sección introduce dos conceptos importantes: los repositorios y los datasources.
+
+Los **datasources** son los orígenes de datos de nuestra aplicación. Podemos compararlos con los profesores de una universidad: cada profesor imparte una materia distinta, pero todos siguen los lineamientos de la institución. Cada profesor representa un datasource diferente.
+
+Los **repositorios** son la forma en que accedemos a esos datasources. Pensemos en el repositorio como el aula: distintos profesores entran y salen para enseñar sus materias, pero el aula sigue siendo el lugar desde el que accedemos a cada clase.
+
+Estas analogías ayudan a entender conceptos que, aunque son abstracciones del mundo físico, pueden relacionarse con experiencias cotidianas.
+
 ### Recursos sobre `animate_do`
 
 - [Playlist: ejemplo de uso](https://www.youtube.com/watch?v=48jIUnc1TQo&list=PLCKuOXG0bPi1E-uXVd4j2iLqkbTYaHARX&index=1), parte del curso intermedio de Flutter: Animaciones y diseños profesionales.
